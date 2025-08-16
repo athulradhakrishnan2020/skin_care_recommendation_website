@@ -1,0 +1,152 @@
+{
+    "skinTypes": [
+        {
+            "name": "Normal",
+            "detail":"Balanced oil & hydration, minimal pores, no major issues",
+            "recommendations": [
+                {"title": "Cleanser", "description": "Gentle foaming or gel cleanser"},
+                {"title": "Moisturizer", "description": "Lightweight lotion"},
+                {"title": "Sunscreen", "description": "SPF 30+ daily"},
+                {"title": "recommended", "description": "Vitamin C serum for glow"}
+            ]
+        },
+        {
+            "name": "Oily",
+            "detail":"Shiny, greasy feel, enlarged pores, prone to acne and blackheads",
+            "recommendations": [
+                {"title": "Cleanser", "description": "Salicylic acid or gel-based cleanser"},
+                {"title": "Moisturizer", "description": "Oil-free, non-comedogenic moisturizer"},
+                {"title": "Sunscreen", "description": "Matte or gel SPF"},
+                {"title": "recommended", "description": "Treatment: Niacinamide, Clay mask (weekly)"}
+            ]
+        },
+        {
+            "name": "Dry",
+            "detail":"Tight, rough, flaky skin, may feel itchy or appear dull",
+            "recommendations": [
+                {"title": "Cleanser", "description": "Cream or hydrating cleanser (no foaming)"},
+                {"title": "Moisturizer", "description": "Thick cream with hyaluronic acid or ceramides"},
+                {"title": "Sunscreen", "description": "Moisturizing SPF Hydrating SPF 30+"},
+                {"title": "recommended", "description": "Treatment: Hyaluronic acid, Overnight mask, Hydrating serum, facial oils"}
+            ]
+        },
+        {
+            "name": "Combination",
+            "detail":"Oily T-zone (forehead, nose, chin), dry/normal cheeks, enlarged pores in T-zone",
+            "recommendations": [
+                {"title": "Cleanser", "description": "Gel-based cleanser for T-zone, cream cleanser for dry areas"},
+                {"title": "Moisturizer", "description": "Lightweight, oil-free moisturizer"},
+                {"title": "Sunscreen", "description": "Broad-spectrum SPF 30+"},
+                {"title": "recommended", "description": "Treatment: Exfoliating acids, Hydrating serum"}
+            ]
+        },
+        {
+            "name": "Sensitive",
+            "detail":"Redness, irritation, allergic reactions, may be dry or oily",
+            "recommendations": [
+                {"title": "Cleanser", "description": "Fragrance-free, gentle cleanser"},
+                {"title": "Moisturizer", "description": "Hypoallergenic, fragrance-free moisturizer"},
+                {"title": "Sunscreen", "description": "Physical sunscreen with zinc oxide or titanium dioxide"},
+                {"title": "recommended", "description": "Treatment: Soothing ingredients like aloe vera, chamomile"}
+            ]
+        }
+    ],
+    "concerns": [
+        {
+            "concern": "Acne",
+            "solutions": ["Use salicylic acid cleanser",
+                            "benzoyl peroxide spot treatment", 
+                            "non-comedogenic moisturizer", 
+                            "avoid heavy oils", 
+                            "consider retinoids at night."],
+            "causes": ["Hormonal changes", 
+                        "excess oil production", 
+                        "clogged pores", 
+                        "bacteria"]
+        },
+        {
+            "concern": "Dark Spots",
+            "solutions": ["Incorporate vitamin C serum", 
+                            "use sunscreen daily", 
+                            "consider exfoliating acids (AHA/BHA)", 
+                            "consult a dermatologist for stronger treatments."],
+            "causes": ["Sun exposure", 
+                        "inflammation", 
+                        "post-acne marks."]
+        },
+        {
+            "concern": "Wrinkles",
+            "solutions": ["Use retinol or retinoid products", 
+                            "apply hyaluronic acid serum", 
+                            "moisturize regularly", 
+                            "always use sunscreen."],
+            "causes": ["Loss of collagen and elastin", 
+                        "sun damage", 
+                        "repetitive facial movements."]
+        },
+        {
+            "concern": "Redness",
+            "solutions": ["Use gentle, fragrance-free products", 
+                            "apply soothing ingredients like aloe vera or chamomile", 
+                            "avoid harsh scrubs or exfoliants."],
+            "causes": ["Sensitive skin", 
+                        "rosacea", 
+                        "irritation from products."]
+        },
+        {
+            "concern": "Large Pores",
+            "solutions": ["Use salicylic acid cleanser", 
+                            "clay masks weekly", 
+                            "non-comedogenic moisturizer", 
+                            "consider chemical peels or retinoids."],
+            "causes": ["Excess oil production", 
+                        "clogged pores", 
+                        "loss of elasticity."]
+        },
+        {
+            "concern": "Dull Skin",
+            "solutions": ["Exfoliate regularly with AHA/BHA", "use vitamin C serum", "hydrate with hyaluronic acid", "ensure proper sun protection."],
+            "causes": ["Dead skin cell buildup", "dehydration", "lack of exfoliation."]
+        },
+        {
+            "concern": "Puffiness",
+            "solutions": ["Use cold compresses", "caffeine-infused products", "ensure proper hydration", "get enough sleep."],
+            "causes": ["Fluid retention", "lack of sleep", "allergies."]
+        },
+        {
+            "concern": "Uneven Skin Tone",
+            "solutions": ["Use brightening products with vitamin C", "niacinamide", "exfoliate regularly."],
+            "causes": ["Sun exposure", "hormonal changes", "post-inflammatory hyperpigmentation."]
+        },
+        {
+            "concern": "Hyperpigmentation",
+            "solutions": ["Use products with vitamin C", "niacinamide", "retinoids", "always apply sunscreen."],
+            "causes": ["Sun exposure", "inflammation", "post-acne marks."]
+        },
+        {
+            "concern": "Dehydrated Skin",
+            "solutions": ["Use hydrating serums with hyaluronic acid", "drink plenty of water", "avoid harsh cleansers."],
+            "causes": ["Lack of moisture", "harsh weather", "over-cleansing."]
+        },
+        {
+            "concern": "Blackheads",
+            "solutions": ["Use salicylic acid cleanser", "clay masks", "non-comedogenic products", "consider regular exfoliation."],
+            "causes": ["Clogged pores from excess oil and dead skin cells."]
+        },
+        {
+            "concern": "Whiteheads",
+            "solutions": ["Use gentle exfoliation", "salicylic acid", "avoid heavy creams", "consult a dermatologist for extractions if needed."],
+            "causes": ["Clogged pores with trapped oil and bacteria."]
+        },
+        {
+            "concern": "Rough Texture",
+            "solutions": ["Exfoliate regularly with AHA/BHA", "use a gentle scrub", "moisturize daily."],
+            "causes": ["Dead skin cell buildup", "lack of exfoliation", "dry skin."]
+        },
+        {
+            "concern": "Sensitivity",
+            "solutions": ["Use fragrance-free, gentle products", "avoid harsh ingredients", "consult a dermatologist for specific treatments."],
+            "causes": ["Environmental factors", "harsh products", "underlying skin conditions."]
+        }
+    ]
+}
